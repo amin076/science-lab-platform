@@ -1,82 +1,16 @@
-# 🚀 React + Firebase Template
+# React + Vite
 
-A professional starter template for building scalable React apps with Firebase integration, using Vite, ESLint, Prettier, and modern best practices.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
----
+Currently, two official plugins are available:
 
-## 📦 Features
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-- ⚛️ React with Vite for fast development
-- 🔥 Firebase integration (Auth + Firestore)
-- 📁 Organized folder structure (`src`, `components`, `pages`, `hooks`, `firebase`)
-- 🎯 ESLint + Prettier for clean code
-- 🔐 `.env.example` for secure environment setup
-- 📄 Template-ready for GitHub reuse
+## React Compiler
 
----
+The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## 🛠️ Getting Started
+## Expanding the ESLint configuration
 
-### 1. Create a new project from this template
-
-Click the **"Use this template"** button on GitHub to create a new repository.
-
-### 2. Clone your new project
-
-```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_PROJECT_NAME.git
-cd YOUR_PROJECT_NAME
-```
-### 3. Install dependencies
-
-```bash
-npm install
-```
-### 4. Create .env file
-Copy .env.example and rename it to .env, then fill in your Firebase credentials:
-VITE_API_KEY=your_api_key_here
-VITE_AUTH_DOMAIN=your_project_id.firebaseapp.com
-VITE_PROJECT_ID=your_project_id
-VITE_STORAGE_BUCKET=your_project_id.appspot.com
-VITE_MESSAGING_SENDER_ID=your_sender_id
-VITE_APP_ID=your_app_id
-
-
-5. Run the app
-```bash
-npm run dev
-```
-
-
-🧱 Folder Structure
-src/
-├── App.js
-├── main.jsx
-├── components/
-├── pages/
-├── hooks/
-└── firebase/
-    └── config.js
-public/
-└── index.html
-
-
-
-🧪 Linting & Formatting
-- Run ESLint:
-```bash
-npm run lint
-```
-- Format with Prettier:
-```bash
-npm run format
-```
-
-
-📄 License
-This project is licensed under the MIT License.
-
-You can paste this directly into your `README.md` file. Once committed, your template will be fully documented and ready for reuse. Let me know if you'd like to add sections for contributing, deployment, or Firebase Auth setup next.
-
-
-
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
